@@ -1,0 +1,105 @@
+
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+
+ul.nav-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul.nav-list li {
+    margin: 10px 0;
+}
+
+ul.nav-list a {
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.colors-table {
+    border-collapse: collapse;
+    width: 300px;
+}
+
+.colors-table th,
+.colors-table td {
+    border: 1px solid #555;
+    padding: 8px;
+    text-align: left;
+}
+
+.colors-table th {
+    background-color: #f0f0f0;
+}
+
+.multi-table {
+    border-collapse: collapse;
+}
+
+.multi-table th,
+.multi-table td {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: center;
+    width: 40px;
+}
+
+.multi-table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+
+
+}
+
+
+
+    body { text-align: center; background: #f4f4f4; }
+        .container { max-width: 600px; margin: 20px auto; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .hp-bar { background: #eee; border-radius: 5px; overflow: hidden; height: 30px; border: 1px solid #ccc; margin-bottom: 10px; }
+        .hp { height: 100%; color: white; font-weight: bold; padding-top: 4px; box-sizing: border-box; transition: width 0.5s; }
+        .player-hp .hp { background: #28a745; }
+        .server-hp .hp { background: #dc3545; }
+        .log { height: 150px; overflow-y: auto; border: 1px solid #ddd; padding: 10px; text-align: left; background: #fafafa; margin-top: 20px; }
+        .log p { margin: 0 0 5px; border-bottom: 1px dashed #eee; padding-bottom: 5px; }
+        form label { margin: 0 10px; font-size: 1.2em; }
+        button { padding: 10px 20px; font-size: 1.1em; cursor: pointer; }
+
+
+
+
+.container { 
+            max-width: 700px; 
+            margin: 20px auto; 
+            padding: 20px; 
+            background: #fff; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+        }
+        textarea { 
+            width: 95%; 
+            height: 100px; 
+            padding: 10px; 
+            font-family: monospace; 
+            font-size: 1.1em;
+        }
+        button { 
+            padding: 10px 20px; 
+            font-size: 1.1em; 
+            cursor: pointer; 
+        }
+        pre { 
+            background: #f4f4f4; 
+            padding: 15px; 
+            border-radius: 5px; 
+            border: 1px solid #ddd; 
+            white-space: pre-wrap; 
+            word-wrap: break-word; 
+            font-size: 1.1em;
+        }
+
+
+
+    
